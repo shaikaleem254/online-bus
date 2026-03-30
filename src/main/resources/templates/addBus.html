@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Add Bus</title>
+<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+	<div class="navbar">Add Bus</div>
+
+	<div class="container">
+
+		<form action="/addBus" method="post">
+			Bus Name: <input type="text" name="busName"><br> Source:
+			<input type="text" name="source"><br> Destination: <input
+				type="text" name="destination"><br> Price: <input
+				type="text" name="price"><br>
+			<br>
+
+			<button type="submit">Add Bus</button>
+		</form>
+
+		<br> <a href="/home"><button>Back</button></a>
+
+	</div>
+
+</body>
+</html>

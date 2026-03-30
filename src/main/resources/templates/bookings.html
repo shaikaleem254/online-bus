@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+	<div class="navbar">All Bookings</div>
+
+	<div class="container">
+		<table>
+			<tr>
+				<th>Passenger</th>
+				<th>Bus</th>
+				<th>Source</th>
+				<th>Destination</th>
+				<th>Price</th>
+			</tr>
+
+			<tr th:each="b : ${bookings}">
+				<td th:text="${b.passengerName}"></td>
+				<td th:text="${b.busName}"></td>
+				<td th:text="${b.source}"></td>
+				<td th:text="${b.destination}"></td>
+				<td th:text="${b.price}"></td>
+			</tr>
+
+		</table>
+	</div>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Search Bus</title>
+<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+	<div class="navbar">Search Bus</div>
+
+	<div class="container">
+
+		<form action="/search" method="get">
+			Source: <input type="text" name="source"><br>
+
+			Destination: <input type="text" name="destination"><br>
+			<br>
+
+			<button type="submit">Search</button>
+		</form>
+
+		<br> <a href="/home"><button>Back</button></a>
+
+	</div>
+
+</body>
+</html>

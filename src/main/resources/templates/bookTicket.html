@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+	<div class="navbar">Book Ticket</div>
+
+	<div class="container">
+		<form action="/saveBooking" method="post">
+			Passenger Name: <input type="text" name="passengerName"><br>
+			<br> Bus Name: <input type="text" name="busName"
+				th:value="${bus.busName}"><br>
+			<br> Source: <input type="text" name="source"
+				th:value="${bus.source}"><br>
+			<br> Destination: <input type="text" name="destination"
+				th:value="${bus.destination}"><br>
+			<br> Price: <input type="text" name="price"
+				th:value="${bus.price}"><br>
+			<br>
+			<button type="submit">Confirm Booking</button>
+		</form>
+	</div>
+
+</body>
+</html>
